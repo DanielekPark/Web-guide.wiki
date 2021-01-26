@@ -506,12 +506,12 @@ USING AN EACH LOOP IN A MAP
   `} `
 `}`
 ===OUTPUTS===
-`.icn-ent{color: #79ccf5} `
-`.icn-arch{color: #fd6f6} `
-`.icn-edu{color: #23bbae} `
-`.icn-sim{color: #2377bb} `
-`.icn-soc{color: #ada3fo} `
-`.icn-games{color: #3cb144} `
+.icn-ent{color: #79ccf5} 
+.icn-arch{color: #fd6f6} 
+.icn-edu{color: #23bbae} 
+.icn-sim{color: #2377bb} 
+.icn-soc{color: #ada3fo} 
+.icn-games{color: #3cb144} 
 
 
 SOURCE MAP HELPS WITH FINDING THE SOURCE CODE IN THE DEVELOPER TOOLS CLICK ON SETTING SUNDER SOURCES CHECK ENABLE CSS SOURCE MAP
