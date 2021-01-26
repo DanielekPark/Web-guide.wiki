@@ -21,10 +21,10 @@ SASS VARIABLES (like javascript variables)
 
 ====INPUT====
 
-`$color-primary: #278da4;`
-`.btn-info{`
-  `background-color: $color-primary;`
-`}`
+```$color-primary: #278da4;
+.btn-info{
+  background-color: $color-primary;
+}```
 
 ====OUTPUT====
 
@@ -513,6 +513,5 @@ USING AN EACH LOOP IN A MAP
 `.icn-soc{color: #ada3fo} `
 `.icn-games{color: #3cb144} `
 
-***
 
-SOURCE MAP HELPS WITH FINDING THE SOURCE CODE IN THE DEVELOPER TOOLS CLICK ON SETTINGSUNDER SOURCES CHECK ENABLE CSS SOURCE MAP
+SOURCE MAP HELPS WITH FINDING THE SOURCE CODE IN THE DEVELOPER TOOLS CLICK ON SETTING SUNDER SOURCES CHECK ENABLE CSS SOURCE MAP
